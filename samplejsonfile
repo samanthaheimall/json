@@ -1,0 +1,71 @@
+{
+  "application_name": "ZoetisDx (PROD)",
+  "system_owner": "shailesh.dubey@zoetis.com",
+  "secondary_system_owner": "vishnu.prabhakar@zoetis.com",
+  "rg_relationships": [
+   {
+     "child_name": "uat-eastus2-gdxi-rg-decom",
+     "child_sys_id": "b1616a1debcdb6505ee9f4e4cad0cd03",
+     "child_class_name": "cmdb_ci_cloud_resource",
+     "child_relationships": [
+       {
+         "child.sys_id": "fa61aa1debcdb6505ee9f4e4cad0cdfc",
+         "child.sys_class_name": "cmdb_ci_cloud_resource",
+         "child.name": "qa-eastus2-gdxi-insights-01-decom"
+       },
+       {
+         "child.sys_id": "1f616e99eb45f210fb4af957cad0cd4f",
+         "child.sys_class_name": "cmdb_ci_cloud_resource",
+         "child.name": "qaeastus2gdxikv02-decom"
+       },
+       {
+         "child.sys_id": "0361ea1debcdb6505ee9f4e4cad0cd11",
+         "child.sys_class_name": "cmdb_ci_cloud_resource",
+         "child.name": "qa-eastus2-gdxi-uai-01-decom"
+       },
+       {
+         "child.sys_id": "5e61a299eb45f210fb4af957cad0cd3e",
+         "child.sys_class_name": "cmdb_ci_cloud_resource",
+         "child.name": "azrqagdxistorbkup01"
+       },
+       {
+         "child.sys_id": "af616e99eb45f210fb4af957cad0cdfb",
+         "child.sys_class_name": "cmdb_ci_cloud_resource",
+         "child.name": "qa-eastus2-gdxi-stapp-02-decom"
+       },
+       {
+         "child.sys_id": "9b61ea1debcdb6505ee9f4e4cad0cd6c",
+         "child.sys_class_name": "cmdb_ci_cloud_resource",
+         "child.name": "qa-eastus2-gdxi-redis01-decom"
+       }
+     ]
+   },
+   {
+     "child_name": "uat-eastus2-cdsp-rg",
+     "child_sys_id": "432dbbffeb2d7214fb4af957cad0cda0",
+     "child_class_name": "cmdb_ci_cloud_resource",
+     "child_relationships": [
+       {
+         "child.sys_id": "672dbfffeb2d7214fb4af957cad0cd34",
+         "child.sys_class_name": "cmdb_ci_cloud_resource",
+         "child.name": "qa-eastus2-cdsp-sbqueue-02"
+       },
+       {
+         "child.sys_id": "ff2df33beb697a145ee9f4e4cad0cd9a",
+         "child.sys_class_name": "cmdb_ci_cloud_resource",
+         "child.name": "qa-eastus2-cdsp-sbtopic-02"
+       },
+       {
+         "child.sys_id": "172dbbffeb2d7214fb4af957cad0cda6",
+         "child.sys_class_name": "cmdb_ci_cloud_resource",
+         "child.name": "uateastus2cdspkv01"
+       },
+       {
+         "child.sys_id": "d72dfff7eb697a145ee9f4e4cad0cdc3",
+         "child.sys_class_name": "cmdb_ci_cloud_resource",
+         "child.name": "uat-eastus2-cdsp-sbns-01"
+       }
+     ]
+   }
+  ]
+}
